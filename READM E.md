@@ -10,7 +10,7 @@ This is a multi-page Power BI report I built to practice sales and profit analys
 > **About the data:** the data is made up (synthetic) and was used for a Power BI training project. The numbers are only examples and do not belong to a real company. Values are in **Rial**. The data covers the Shamsi years 1399–1406 (2020–2027), so it includes some future dates.
 > The dashboard itself is in **Persian (right-to-left)** and uses the **Shamsi calendar**.
 
-![Dashboard preview](screenshots/00-menu.png)
+![Dashboard preview](https://github.com/reyhane12387-ship-it/powerbi-sales-profit-dashboard/blob/main/Screenshot%202026-12-07%20090322_090834.png)
 
 ## What I wanted to find out
 
@@ -33,7 +33,7 @@ This is a multi-page Power BI report I built to practice sales and profit analys
 | 7 | Profit map | Profit by city on a map |
 | 8 | Waybills and targets | Invoices with and without waybill, and actual profit compared with targets |
 
-![Top products and cities](screenshots/01-top-products.png)
+![Total profit and top months](https://github.com/reyhane12387-ship-it/powerbi-sales-profit-dashboard/blob/main/Screenshot%202026-12-07%20090132_090832.png)
 
 ## What I found
 
